@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: poppins, sans-serif;
+}
+
+body {
+  background-image: url(img/background.jpg);
+  padding: 50px 5%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main {
+  height: 66vh;
+  width: 83%;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid  rgba(255, 255, 255, 0.1) ;
+  backdrop-filter: blur(30px);
+  border-radius: 30px;
+  padding: 30px 60px;
+  transform: scale(0);
+  animation: animation 1s ease forwards;
+}
+@keyframes animation{
+  100%{
+    transform: scale(1);
+  }
+}
+header {
+  display: flex;
+  justify-content: space-between;
+}
+header .logo {
+  width: 30%;
+}
+header .logo a {
+  font-size: 40px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+header a {
+  color: #fff;
+  text-decoration: none;
+}
+header .navication {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: space-around;
+  align-items: center;
+  width: 35%;
+  position: relative;
+}
+header .navication a {
+  font-size: 20px;
+  transition: 0.3s;
+  padding-bottom: 5px;
+
+}
+header .navication a:hover {
+  font-size: 20px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid #fff;
+}
+main{
+  margin-top: 8rem;
+  display: flex;
+}
+.main-one{
+  color: #fff;
+}
+.main-one h1{
+  color: #fff;
+  font-weight: 800;
+  font-size: 53px;
+  margin-bottom: 2px;
+}
+.main-one h2{
+  color: #fff;
+  font-weight: 700;
+  font-size: 27px;
+  margin-bottom: 15px;
+
+}
+.main-one p{
+  color: #fff;
+  width: 836px;
+  height: 100px;
+  line-height: 32px;
+  font-size: 20px;
+  font-weight: 500;
+
+}
+.main-tow{
+  display: flex;
+  align-items: center;
+  gap: 79px;
+  height: 90px;
+  margin-top: 39px;
+}
+.main-tow button{
+  height: 51px;
+  width: 193px;
+  border-radius: 29px;
+  background-color: #fff;
+  box-shadow: 6px 6px 32px white;
+  color: #2d2828;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  transition: 0.5s;
+  animation: button 1s ease forwards;
+  transform: scale(0)  tral;
+}
+.main-tow button:hover{
+  border-radius: 20px;
+  transition: 0.5s;
+ border: 2px solid white;
+ background-color: transparent;
+ color: white;
+ box-shadow: none;
+}
+.socel-icon{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.socel-icon a{
+    color: white;
+    text-decoration: none;
+    border: 2px solid white;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    border-radius: 50%;
+    padding: 10px;
+    transition: 0.5s;
+    
+}
+.socel-icon a:hover{
+    color: black;
+    text-decoration: none;
+    border: 2px solid white;
+    background-color: white;
+    box-shadow: 0px 0px 10px #fff;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    border-radius: 50%;
+    padding: 10px;
+    
+}
+.image-part{
+  height: 400px;
+  width: 400px;
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 20px white;
+  position: relative;
+  top: -30px;
+  overflow: hidden;
+  margin-left: 72px;
+
+}
+.image-part img{
+  position: absolute;
+  top: 18px;
+  left: -4px;
+  height: 429px;
+}
