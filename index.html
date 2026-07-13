@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Al Rafi</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
 </head>
 <body>
@@ -13,39 +14,126 @@
                 <div class="logo">
                     <a href="#">Portfolio.</a>
                 </div>
+
+                <i class="ri-menu-3-line menu-btn"></i>
+
                 <div class="navication">
-                    <a href="">Home</a>
-                    <a href="">About</a>
-                    <a href="">Contact Us</a>
-                    <a href="">Service</a>
+                    <a href="#home" class="nav-link active-link" data-page="home">Home</a>
+                    <a href="#about" class="nav-link" data-page="about">About</a>
+                    <a href="#contact" class="nav-link" data-page="contact">Contact Us</a>
+                    <a href="#service" class="nav-link" data-page="service">Service</a>
                 </div>
             </header>
-            <main>
-                <div class="text-and-icon">
-                    <div class="main-one">
-                        <h1>Al Rafi</h1>
-                        <h2>Web Deploper & Deginder</h2>
-                        <p>
-                            Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                            Molestias voluptatum illo quasi quae atque dolorum veritatis
-                            nulla quaerat adipisci modi!lorem10 Lorem ipsum dolor sit amet,Culpa fuga expedita perferendis. Quaerat, at rerum.
-                        </p>
-                    </div>
-                    <div class="main-tow">
-                        <button>Dowonload CV</button>
-                        <div class="socel-icon">
-                                <a href="#"><i class="ri-facebook-circle-fill"></i></a>
-                                <a href="#"><i class="ri-instagram-line"></i></a>
-                                <a href="#"><i class="ri-twitter-fill"></i></a>
-                                <a href="#"><i class="ri-github-fill"></i></a>
-                                <a href="#"><i class="ri-linkedin-fill"></i></a>
+
+            <div class="page-wrapper">
+
+                <!-- HOME SECTION-->
+                <section class="page active" id="home">
+                    <div class="text-and-icon">
+                        <div class="main-one">
+                            <h1>Al Rafi</h1>
+                            <h2>Web Developer</h2>
+                            <p>
+                                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                                Molestias voluptatum illo quasi quae atque dolorum veritatis
+                                nulla quaerat adipisci modi!lorem10 Lorem ipsum dolor sit amet,Culpa fuga expedita perferendis. Quaerat, at rerum.
+                            </p>
+                        </div>
+                        <div class="main-tow">
+                            <button>Dowonload CV</button>
+                            <div class="socel-icon">
+                                    <a href="#"><i class="ri-facebook-circle-fill"></i></a>
+                                    <a href="#"><i class="ri-instagram-line"></i></a>
+                                    <a href="#"><i class="ri-twitter-fill"></i></a>
+                                    <a href="#"><i class="ri-github-fill"></i></a>
+                                    <a href="#"><i class="ri-linkedin-fill"></i></a>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="image-part">
-                    <img src="img/home.png" alt="photo">
-                </div>
-            </main>
+                    <div class="image-part">
+                        <img src="img/home.png" alt="photo">
+                    </div>
+                </section>
+
+                <!-- ABOUT SECTION-->
+                <section class="page" id="about">
+                    <div class="about-content">
+                        <h1>About Me</h1>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem,
+                            fugit odio harum illum molestiae debitis, praesentium quos
+                            explicabo nulla sequi sunt dolor, dolorum aliquid excepturi
+                            perferendis rerum? Consectetur, aliquam voluptas.
+                        </p>
+
+                        <div class="skills-box">
+                            <div class="skill-item">
+                                <i class="ri-code-s-slash-line"></i>
+                                <span>HTML / CSS</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="ri-javascript-line"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="ri-reactjs-line"></i>
+                                <span>React</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="ri-tailwind-css-line"></i>
+                                <span>Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SERVICE SECTION -->
+                <section class="page" id="service">
+                    <div class="service-content">
+                        <h1>Services</h1>
+                        <div class="service-box">
+                            <div class="service-card">
+                                <i class="ri-layout-4-line"></i>
+                                <h3>Web Design</h3>
+                                <p>Clean, modern and responsive interface design.</p>
+                            </div>
+                            <div class="service-card">
+                                <i class="ri-code-box-line"></i>
+                                <h3>Web Development</h3>
+                                <p>Fast and scalable front-end development.</p>
+                            </div>
+                            <div class="service-card">
+                                <i class="ri-smartphone-line"></i>
+                                <h3>Responsive Build</h3>
+                                <p>Pixel perfect on every device and screen.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CONTACT SECTION -->
+                <section class="page" id="contact">
+                    <div class="contact-content">
+                        <h1>Contact Us</h1>
+                        <div class="contact-box">
+                            <div class="contact-info">
+                                <p><i class="ri-mail-line"></i> example@email.com</p>
+                                <p><i class="ri-phone-line"></i> +880 000 000 000</p>
+                                <p><i class="ri-map-pin-line"></i> Bangladesh</p>
+                            </div>
+                            <div class="contact-form">
+                                <input type="text" placeholder="Your Name">
+                                <input type="email" placeholder="Your Email">
+                                <textarea placeholder="Your Message" rows="4"></textarea>
+                                <button type="button">Send Message</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
     </div>
+
+    <script src="script.js"></script>
 </body>
 </html>

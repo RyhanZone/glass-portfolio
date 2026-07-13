@@ -1,0 +1,171 @@
+/* =======================================================
+   Breakpoints: 1200px (small laptop) / 992px (tablet landscape)
+   768px (tablet) / 480px (mobile)
+   ======================================================= */
+
+/* ---------- 1200px and below ---------- */
+@media (max-width: 1200px) {
+  .main {
+    width: 92%;
+    height: auto;
+    min-height: 80vh;
+  }
+  .main-one p {
+    max-width: 100%;
+  }
+  .image-part {
+    height: 320px;
+    width: 320px;
+    margin-left: 30px;
+  }
+  .image-part img {
+    height: 340px;
+  }
+}
+
+/* ---------- 992px : tablets / nav starts collapsing ---------- */
+@media (max-width: 992px) {
+  body {
+    padding: 20px 4%;
+  }
+  header .logo {
+    width: auto;
+  }
+  .menu-btn {
+    display: block;
+  }
+  header .navication {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 220px;
+    flex-direction: column;
+    align-items: flex-start;
+    background: rgba(20, 20, 20, 0.9);
+    backdrop-filter: blur(20px);
+    border-radius: 15px;
+    padding: 20px;
+    gap: 15px;
+    display: none;
+    z-index: 10;
+  }
+  header .navication.show {
+    display: flex;
+  }
+  #home {
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    overflow-y: auto;
+  }
+  .text-and-icon {
+    align-items: center;
+  }
+  .main-tow {
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    height: auto;
+  }
+  .image-part {
+    margin-left: 0;
+  }
+  .service-box,
+  .contact-box {
+    flex-direction: column;
+  }
+}
+
+/* ---------- 768px : tablets / phones landscape ---------- */
+@media (max-width: 768px) {
+  .main {
+    padding: 20px 25px;
+  }
+  .page-wrapper {
+    margin-top: 5.5rem;
+  }
+  .main-one h1 {
+    font-size: 38px;
+  }
+  .main-one h2 {
+    font-size: 20px;
+  }
+  .main-one p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+  .image-part {
+    height: 260px;
+    width: 260px;
+  }
+  .image-part img {
+    height: 280px;
+  }
+  .about-content h1,
+  .service-content h1,
+  .contact-content h1 {
+    font-size: 30px;
+  }
+  .skills-box {
+    justify-content: center;
+  }
+}
+
+/* ---------- 480px : mobile phones ---------- */
+@media (max-width: 480px) {
+  body {
+    padding: 12px 3%;
+  }
+  .main {
+    padding: 18px 15px;
+    border-radius: 20px;
+  }
+  header .logo a {
+    font-size: 26px;
+  }
+  header .navication {
+    width: 100%;
+    right: 0;
+    left: 0;
+  }
+  .page-wrapper {
+    margin-top: 4.5rem;
+  }
+  .main-one h1 {
+    font-size: 28px;
+  }
+  .main-one h2 {
+    font-size: 16px;
+  }
+  .main-one p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .main-tow {
+    gap: 18px;
+  }
+  .main-tow button {
+    width: 150px;
+    height: 44px;
+    font-size: 15px;
+  }
+  .socel-icon a {
+    height: 40px;
+    width: 40px;
+    font-size: 18px;
+  }
+  .image-part {
+    height: 180px;
+    width: 180px;
+  }
+  .image-part img {
+    height: 195px;
+  }
+  .service-card,
+  .contact-info,
+  .contact-form {
+    min-width: 100%;
+  }
+}
